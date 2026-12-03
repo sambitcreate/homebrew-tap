@@ -1,6 +1,6 @@
 cask "darkrune" do
-  version "0.5.0"
-  sha256 "69ea2b021de6fd15df445be8456f3fb434a49cc785a93b7bf5f52301c37c1d06"
+  version "0.5.1"
+  sha256 "f44844c641771d120a771fd20efce5fbf9eab25b05fd5945571956ffc9f9792f"
 
   url "https://github.com/sambitcreate/darkrune/releases/download/v#{version}/Darkrune-v#{version}-macos-arm64.dmg"
   name "Darkrune"
