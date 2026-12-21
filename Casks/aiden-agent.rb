@@ -1,6 +1,6 @@
 cask "aiden-agent" do
-  version "0.73.0"
-  sha256 "5380d995a961bed494902de0e3d159d0f18de48d2e1b4d65cdc20d4f2af7e4c2"
+  version "0.74.0"
+  sha256 "1f5b07e9ad55a11dcf8ad083c1a18f67ea7bcaed3876ac338481b57528a04daf"
 
   url "https://github.com/sambitcreate/aiden-agent/releases/download/v#{version}/Aiden-Agent-Beta-#{version}-arm64.dmg"
   name "Aiden Agent"
