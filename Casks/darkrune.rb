@@ -1,11 +1,11 @@
 cask "darkrune" do
-  version "0.5.1"
-  sha256 "f44844c641771d120a771fd20efce5fbf9eab25b05fd5945571956ffc9f9792f"
+  version "0.6.0"
+  sha256 "e14d989e89813a05883ffea4af0830a212f40f21c842fcfbefda71e7f8489e44"
 
   url "https://github.com/sambitcreate/darkrune/releases/download/v#{version}/Darkrune-v#{version}-macos-arm64.dmg"
   name "Darkrune"
   desc "GPU-accelerated RAW photo editor"
-  homepage "https://github.com/sambitcreate/darkrune"
+  homepage "https://darkrune.app"
 
   livecheck do
     url :url
